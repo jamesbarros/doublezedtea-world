@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Water</title>
+  <rect width="32" height="32" fill="#387ba3"/>
+  <path d="M-4 8Q0 4 4 8T12 8T20 8T28 8T36 8M-4 19Q0 15 4 19T12 19T20 19T28 19T36 19M-4 29Q0 25 4 29T12 29T20 29T28 29T36 29" fill="none" stroke="#79bad2" stroke-width="2"/>
+</svg>

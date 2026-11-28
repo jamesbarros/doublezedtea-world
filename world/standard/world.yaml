@@ -1,0 +1,14 @@
+# The ordinary reusable standard world. Registry loading is not implemented yet.
+name: Standard World
+objects:
+  - wall
+  - floor
+  - player
+  - treasure_chest
+  - door
+  - key
+  - trap
+  - sign
+  - water
+  - creature
+  - portal
