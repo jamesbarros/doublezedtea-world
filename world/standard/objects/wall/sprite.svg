@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Stone Wall</title>
+  <rect width="32" height="32" fill="#66717a"/>
+  <path d="M0 10H32M0 21H32M16 0V10M8 10V21M24 10V21M16 21V32" fill="none" stroke="#35404a" stroke-width="2"/>
+  <path d="M2 2H14M18 2H30M2 12H6M10 12H22M26 12H30M2 23H14M18 23H30" stroke="#a6afb5"/>
+</svg>

@@ -1,0 +1,12 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Player
+symbol: "@"
+sprite: sprite.svg
+solid: false
+# Objects occupy the layer above terrain.
+layer: object
+
+# Optional convention used by this library's trap.
+properties:
+  hp: 10

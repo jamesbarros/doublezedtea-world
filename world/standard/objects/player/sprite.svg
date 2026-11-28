@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Player</title>
+  <ellipse cx="16" cy="28" rx="9" ry="2" fill="#263238" opacity=".25"/>
+  <path d="M9 15h14l3 12H6Z" fill="#347eaa" stroke="#263d54" stroke-width="1.5"/>
+  <circle cx="16" cy="9" r="6" fill="#e8b58b" stroke="#513d35" stroke-width="1.5"/>
+  <path d="M10 8V5l6-3 6 3v3" fill="#644b38"/>
+  <path d="M13 10h1m4 0h1" stroke="#392d2a" stroke-width="2"/>
+  <path d="M11 27v3m10-3v3" stroke="#263d54" stroke-width="3"/>
+</svg>

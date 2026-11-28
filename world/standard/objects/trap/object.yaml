@@ -1,0 +1,18 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Spike Trap
+symbol: "^"
+sprite: sprite.svg
+solid: false
+# Objects occupy the layer above terrain.
+layer: object
+
+# This is an explicit compatibility contract, not an engine health mechanic.
+actor_properties:
+  hp: integer
+
+script: |
+  WHEN TOUCHED
+      SUB ACTOR.hp 1
+      SAY "The spikes hurt!"
+  END

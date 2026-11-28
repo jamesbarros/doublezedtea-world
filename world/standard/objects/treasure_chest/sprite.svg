@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Treasure Chest</title>
+  <rect x="3" y="13" width="26" height="15" rx="2" fill="#93613b" stroke="#523924" stroke-width="2"/>
+  <path d="M3 14V10Q3 5 9 5H23Q29 5 29 10V14Z" fill="#c08a50" stroke="#523924" stroke-width="2"/>
+  <path d="M8 6V27M24 6V27" stroke="#d9b66c" stroke-width="3"/>
+  <rect x="13" y="12" width="6" height="7" rx="1" fill="#e6c65d" stroke="#765525"/>
+  <circle cx="16" cy="15" r="1" fill="#523924"/>
+</svg>

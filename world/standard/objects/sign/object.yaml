@@ -1,0 +1,14 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Wooden Sign
+symbol: "?"
+sprite: sprite.svg
+solid: true
+# Objects occupy the layer above terrain.
+layer: object
+
+# This is ordinary world-author code, not a special engine behavior.
+script: |
+  WHEN TOUCHED
+      SAY "Welcome to Double Zed Tea!"
+  END

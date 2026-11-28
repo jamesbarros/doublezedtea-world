@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Golden Key</title>
+  <circle cx="10" cy="10" r="6" fill="none" stroke="#a36d22" stroke-width="6"/>
+  <circle cx="10" cy="10" r="6" fill="none" stroke="#efc75b" stroke-width="3"/>
+  <path d="M14 14L27 27M20 20l4-4m0 8 4-4" stroke="#a36d22" stroke-width="5" stroke-linecap="square"/>
+  <path d="M14 14L27 27M20 20l4-4m0 8 4-4" stroke="#efc75b" stroke-width="3"/>
+</svg>

@@ -1,0 +1,33 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Treasure Chest
+symbol: "T"
+sprite: sprite.svg
+solid: true
+# Objects occupy the layer above terrain.
+layer: object
+# Each chest instance has its own copy of these properties.
+properties:
+  opened: false
+
+appearances:
+  open:
+    symbol: "t"
+    sprite: open.svg
+
+# Resource names are defined by creators, not the engine.
+inventory:
+  gold: 10
+
+# Transfer all contents of this named resource on first contact.
+script: |
+  WHEN TOUCHED
+      IF opened == false
+          TRANSFER ALL gold TO ACTOR
+          SET opened = true
+          APPEAR open
+          SAY "You open the chest and collect its gold."
+      ELSE
+          SAY "This chest is already open."
+      ENDIF
+  END
