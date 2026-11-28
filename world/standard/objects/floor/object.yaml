@@ -1,0 +1,8 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Stone Floor
+symbol: "."
+sprite: sprite.svg
+solid: false
+# Proposed layer hint; not yet interpreted by the engine.
+layer: terrain

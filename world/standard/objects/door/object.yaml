@@ -1,0 +1,32 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Wooden Door
+symbol: "+"
+sprite: sprite.svg
+solid: true
+# Objects occupy the layer above terrain.
+layer: object
+
+properties:
+  opened: false
+
+appearances:
+  open:
+    symbol: "/"
+    sprite: open.svg
+    solid: false
+
+# The key is stored in the door when it opens.
+script: |
+  WHEN TOUCHED
+      IF opened == false
+          IF ACTOR HAS 1 golden_key
+              TRANSFER 1 golden_key FROM ACTOR
+              SET opened = true
+              APPEAR open
+              SAY "You unlock the door."
+          ELSE
+              SAY "The door is locked. You need a golden key."
+          ENDIF
+      ENDIF
+  END

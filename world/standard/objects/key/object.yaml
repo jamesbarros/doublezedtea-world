@@ -1,0 +1,19 @@
+# Double Zed Tea starter definition; original project asset.
+# Change the symbol or sprite to customize its appearance.
+name: Golden Key
+symbol: "k"
+sprite: sprite.svg
+solid: false
+# Objects occupy the layer above terrain.
+layer: object
+
+# Any resource name could be used here.
+inventory:
+  golden_key: 1
+
+script: |
+  WHEN TOUCHED
+      TRANSFER ALL golden_key TO ACTOR
+      SAY "You pick up the golden key."
+      REMOVE SELF
+  END

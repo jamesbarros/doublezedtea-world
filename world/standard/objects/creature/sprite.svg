@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Slime</title>
+  <ellipse cx="16" cy="28" rx="12" ry="2" fill="#263238" opacity=".25"/>
+  <path d="M3 25Q3 7 16 6Q29 7 29 25Q23 29 16 26Q9 29 3 25Z" fill="#79a65a" stroke="#3e653b" stroke-width="2"/>
+  <path d="M9 14q3-5 7-4" fill="none" stroke="#b7d790" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="11" cy="19" r="2" fill="#283e30"/>
+  <circle cx="21" cy="19" r="2" fill="#283e30"/>
+</svg>

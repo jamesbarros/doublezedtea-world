@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Original Double Zed Tea project artwork, AI-assisted. No third-party assets. See world/standard/CREDITS.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Wooden Door</title>
+  <rect x="5" y="1" width="22" height="31" fill="#5b4637"/>
+  <rect x="8" y="4" width="16" height="28" fill="#b8834d"/>
+  <path d="M13 4V32M19 4V32" stroke="#805633"/>
+  <path d="M8 9H24M8 25H24" stroke="#62666a" stroke-width="3"/>
+  <circle cx="21" cy="18" r="2" fill="#edcb6e"/>
+</svg>

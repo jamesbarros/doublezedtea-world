@@ -1,0 +1,56 @@
+
+name: The First Room
+description: A small room for testing our game engine.
+
+# Import reusable objects from the standard world.
+include:
+  - standard/wall
+  - standard/floor
+  - standard/player
+  - standard/treasure_chest
+  - standard/sign
+  - standard/key
+  - standard/door
+  - standard/trap
+
+# Define what each map symbol represents.
+legend:
+  "#": standard/wall
+  ".": standard/floor
+  "@": standard/player
+  "T": standard/treasure_chest
+  "?": standard/sign
+  "k": standard/key
+  "+": standard/door
+  "^": standard/trap
+
+# Identify the player-controlled object without hard-coding its symbol.
+player: "@"
+
+# Optional display fields; the engine assigns no meaning to these names.
+status:
+  hp: Health
+
+# Draw the complete terrain, including beneath objects.
+terrain: |
+  ####################
+  #..................#
+  #..................#
+  #..................#
+  #.......#######....#
+  #.......#.....#....#
+  #.......###.###....#
+  #..................#
+  ####################
+
+# An underscore is an empty object cell. Both grids have identical dimensions.
+objects: |
+  ____________________
+  ____________________
+  _k_@___?____________
+  _____^______________
+  ____________________
+  ___________T________
+  ___________+________
+  ____________________
+  ____________________

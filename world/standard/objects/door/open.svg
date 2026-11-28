@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Open wooden door</title>
+  <path d="M5 31V2H27V31" fill="none" stroke="#5b4637" stroke-width="3"/>
+  <path d="M6 3L15 8V28L6 31Z" fill="#b8834d" stroke="#805633"/>
+  <circle cx="12" cy="18" r="1.5" fill="#edcb6e"/>
+</svg>
